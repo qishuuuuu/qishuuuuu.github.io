@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="room-achievements-title room-achievements-desc">
+  <title id="room-achievements-title">房间成就</title>
+  <desc id="room-achievements-desc">深绿色圆角底上的金色奖杯</desc>
+  <defs>
+    <linearGradient id="room-achievements-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a5d4f" />
+      <stop offset="1" stop-color="#12362f" />
+    </linearGradient>
+    <linearGradient id="room-achievements-gold" x1="46" y1="27" x2="82" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f9e3a6" />
+      <stop offset="0.48" stop-color="#e3b453" />
+      <stop offset="1" stop-color="#c48b2e" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#room-achievements-bg)" />
+  <rect x="7.5" y="7.5" width="113" height="113" rx="24.5" fill="none" stroke="#e6c77e" stroke-opacity="0.42" stroke-width="1.5" />
+  <circle cx="64" cy="62" r="47" fill="#fff5da" fill-opacity="0.06" />
+  <path d="M41 38H29C25 38 23 42 25 48C28 57 35 63 45 66" fill="none" stroke="#e6b95c" stroke-width="6" stroke-linecap="round" />
+  <path d="M87 38H99C103 38 105 42 103 48C100 57 93 63 83 66" fill="none" stroke="#e6b95c" stroke-width="6" stroke-linecap="round" />
+  <path d="M41 34H87V53C87 68 78 80 64 84C50 80 41 68 41 53V34Z" fill="url(#room-achievements-gold)" stroke="#8d5d18" stroke-opacity="0.25" stroke-width="1" />
+  <rect x="58" y="83" width="12" height="13" rx="3" fill="#c79137" />
+  <rect x="44" y="95" width="40" height="8" rx="4" fill="#d7a546" />
+  <rect x="40" y="102" width="48" height="9" rx="4.5" fill="#e8bc64" />
+  <path d="M64 44L68.2 52.5L77.6 53.9L70.8 60.5L72.4 69.9L64 65.5L55.6 69.9L57.2 60.5L50.4 53.9L59.8 52.5L64 44Z" fill="#fff3cf" />
+  <path d="M29 27V35M25 31H33M99 85V93M95 89H103" stroke="#f0d285" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+  <circle cx="98" cy="26" r="2" fill="#f0d285" opacity="0.8" />
+  <circle cx="27" cy="92" r="1.6" fill="#f0d285" opacity="0.65" />
+</svg>

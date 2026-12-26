@@ -1,0 +1,15 @@
+{
+  "name": "房间成就",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "仅保存在当前房间的手动成就扩展：GM 管理并授予，玩家只读，发放后全房出现官方视觉提示。",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "成就",
+    "icon": "/icon.svg",
+    "popover": "/index.html",
+    "width": 420,
+    "height": 680
+  },
+  "background_url": "/background.html"
+}
